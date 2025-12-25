@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vegetable Site</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <header class="header">
+            <div class="logo">
+            <h1>vegetable</h1>
+            </div>
+         <div class="navlist">
+             <ul class="sidebar">
+              <li><a href="" ><i class='bx  bx-x' onclick="hidesidebar()"></i></a></li>   
+            <li><a href="">home</a></li>
+            <li><a href="">fruits</a></li>
+            <li><a href="">juice</a></li>
+            <li><a href="">meets</a></li>
+            <li><a href="">pages</a></li>
+            <li><a href="">contactUs</a></li>
+          </ul>
+          <ul class="mainheader">
+            <li><a href="" id="head"   class="hidden">home</a></li>
+            <li><a href="" class="hidden">fruits</a></li>
+            <li><a href="" class="hidden">juice</a></li>
+            <li><a href="" class="hidden">meets</a></li>
+            <li><a href="" class="hidden">pages</a></li>
+            <li><a href="" class="hidden">contactUs</a></li>
+          </ul>
+
+         </div>
+         <div class="search">
+            <div class="searchbox">
+                <input type="text" name="" id="inputsearch" placeholder="Search">
+               <i class='bx bx-search'></i>
+            
+            </div>
+            <div class="resultprint">
+            
+            </div>
+
+         </div>
+
+         <div class="navicon">
+         <i class='bx bxs-heart '></i>
+         <i class='bx bx-cart'></i>
+         
+         </div>
+         <div class="menu">
+             <i class='bx  bx-menu' onclick="showsidebar()"></i> 
+         </div>
+        </header>
+
+
+  <section class="home">
+<!-- Slider main container -->
+<div class="swiper">
+  <!-- Additional required wrapper -->
+  <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide one">
+        <div class="swipernote">
+            <h3>discover new amazing <br> grocery deals</h3>
+      <p>We supply high quality organic product <br>
+    <button>shop now</button>
+        </div>
+      
+    </div>
+    <div class="swiper-slide two" >
+        <div class="swipernote">
+             <h3>discover new <br>amazing grocery deals</h3>
+      <p>We supply high quality organic product <br>
+        <button> shop now </button>
+        </div>
+    </div>
+    <div class="swiper-slide three">
+        <div class="swipernote">
+            <h3>discover new <br> amazing grocery deals</h3>
+      <p>We supply high quality organic product
+        <br>
+        <button> shop now </button>
+        </div>
+        
+    </div>
+    ...
+  </div>
+  <!-- If we need pagination -->
+  <div class="swiper-pagination"></div>
+
+  <!-- If we need navigation buttons -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+
+</div>
+
+
+
+
+
+        </section>
+
+<section class="product">
+    <div class="box une">
+        <p>VEGETABLES</p>
+        <h3>green world</h3>
+        <p>vegetable provide blood to the body</p>
+        <button>learn more <span><i class='bxr  bx-arrow-right'></i> </span></button>
+
+    </div>
+    <div class="box diu">
+        <p>JUICES</p>
+        <h3>green world</h3>
+        <p>vegetable provide blood to the body</p>
+        <button>learn more <span><i class='bxr  bx-arrow-right'></i> </span></button>
+
+
+
+    </div>
+    <div class="box tree">
+        <p>FRUITS</p>
+        <h3>green world</h3>
+        <p>vegetable provide blood to the body</p>
+        <button>learn more <span><i class='bxr  bx-arrow-right'></i> </span></button>
+
+
+    </div>
+
+
+</section>
+
+<section class="display">
+<div class="displaytitle">
+    <h2>FRESH PRODUCTS DIALY!</h3>
+    <p>more over we provide the best fruit which has all the vitamin neccessary <br>for the activation of energ
+        and building the human immune system
+    </p>
+</div>
+
+<div class="displaycart">
+<div class="displaybutton">
+<button class="actived" data-name="All">All</button>
+<button class="" data-name="vegetable">Vegetables</button>
+<button class=""data-name="fruit">fruits</button>
+<button class="" data-name="spice">Spices</button>
+</div>
+<div class="displayproduct">
+<div class="vegetable cards" data-name="vegetable">
+    <span>88.5%</span>
+    <img src="veg1.jpg" alt="">
+    <p>vegetable</p>
+    <h4>$77</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="vegetable cards" data-name="vegetable">
+    <span>33.3%</span>
+    <img src="veg2.jpg" alt="">
+    <p>vegetable</p>
+    <h4>$88</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="vegetable cards" data-name="vegetable">
+    <span>67.4%</span>
+    <img src="veg3.jpg" alt="">
+    <p>vegetable</p>
+    <h4>$39</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="vegetable cards"data-name="vegetable">
+    <span>23.0%</span>
+    <img src="veg4.jpg" alt="">
+    <p>vegetable</p>
+    <h4>$13</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="fruit cards"data-name="fruit">
+    <span>67.8%</span>
+    <img src="fd1.jpg" alt="">
+    <p>fruit</p>
+    <h4>53%</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="fruit cards" data-name="fruit">
+    <span>14.3%</span>
+    <img src="fd2.jpg" alt="">
+    <p>fruit</p>
+    <h4>$25</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="fruit cards" data-name="fruit">
+    <span>63.33%</span>
+    <img src="fd3.jpg" alt="">
+    <p>fruit</p>
+    <h4>$89</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="fruit cards" data-name="fruit">
+    <span>24.7%</span>
+    <img src="fd4.jpg" alt="">
+    <p>fruit</p>
+    <h4>$34</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="spice cards"data-name="spice">
+    <span>100%</span>
+    <img src="spice1.jpg" alt="">
+    <p>spice</p>
+    <h4>$12</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="spice cards" data-name="spice">
+    <span>1%</span>
+    <img src="spice2 copy.jpg" alt="">
+    <p>spice</p>
+    <h4>$45</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="spice cards" data-name="spice">
+    <span>9%</span>
+    <img src="spice3.jpg" alt="">
+    <p>spice</p>
+    <h4>$65</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+<div class="spice cards" data-name="spice">
+    <span>44.5%</span>
+    <img src="spice4.jpg" alt="">
+    <p>spice</p>
+    <h4>$34</h4>
+    <i></i>
+    <p></p>
+
+</div>
+
+</div>
+</div>
+
+
+
+</section>
+
+<section class="jar">
+    <div class="jarcontainer">
+<img src="honey1-Photoroom.png" alt="">
+<div class="jarnote">
+<h5>todays hot deals</h5>
+<h2>original stock honey combo package</h2>
+ <div class="jartime">
+    <div class="days">
+        <p id="days">00</p>
+        <h6>DAYS</h6>
+    </div>
+    <div class="hours">
+        <p id="hours">00</p>
+        <H6>HRS</H6>
+    </div>
+    <div class="minutes">
+        <p id="minutes">00</p>
+        <h6>MINS</h6>
+    </div>
+    <div class="seconds">
+        <p id="seconds">00</p>
+        <H6>SECS</H6>
+    </div>
+ </div>
+ <button class="buttonjar">shop now </button>
+
+</div>
+
+
+    </div>
+
+</section>
+
+<section class="timeline">
+    
+<div class="linevessel">
+<div class="linecontainer leftcontainer ">
+<h2>nature's sweetest gift</h2>
+<p> fruits are natural foods packed with vitamins, minerals, and water that help keep the body 
+    healthy and refreshed. they support digestion and help the body stay hydrated
+</p>
+<button>read more</button>
+<span class="leftarrow"></span>
+</div>
+
+<div class="linecontainer rightcontainer ">
+<h2>Health Wrapped in color</h2>
+<p>each fruit color represent different nutrients-red, yellow, green, and purple fruits all support the 
+    in unique ways. A colorful plate often means a wider range of health benefits. </p>
+<button>read more</button>
+<span class="rightarrow"></span>
+</div>
+
+<div class="linecontainer leftcontainer">
+<h2>fuel for the body</h2>
+<p>fruits provide natural sugars that give quick energy without harming the body when eaten 
+    in balance. They are ideal for mental alertness and physical activity.
+</p>
+<button>read more</button>
+<span class="leftarrow"></span>
+
+</div>
+
+<div class="linecontainer  rightcontainer">
+<h2>sweet without regret</h2>
+<p>fruits are natural foods packed with vitamins, minerals, and water that help keep the body 
+    healthy and refreshed. they support digestion and help the body stay hydrated</p>
+<button>read more</button>
+<span class="rightarrow"></span>
+
+
+
+</div>
+
+<div class="linecontainer leftcontainer ">
+<h2>small bites, big benefits</h2>
+<p>fruits are natural foods packed with vitamins, minerals, and water that help keep the body 
+    healthy and refreshed. they support digestion and help the body stay hydrated</p>
+<button>read more</button>
+<span class="leftarrow"></span>
+
+
+
+</div>
+
+<div class="linecontainer rightcontainer ">
+<h2>fresh today, strong tomorrow</h2>
+<p>fruits are natural foods packed with vitamins, minerals, and water that help keep the body 
+    healthy and refreshed. they support digestion and help the body stay hydrated</p>
+<button> read more</button>
+<span class="rightarrow"></span>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</div>
+</section>
+<footer>
+<div class="footercontainer">
+    <div class="footericon">
+ <i class='bx bxl-facebook'></i>
+ <i class='bx bxl-whatsapp'></i>
+ <i class='bx bxl-twitter'></i>
+ <i class='bx bxl-instagram'></i>
+ <i class='bx bxl-github'></i>
+    </div>
+<div class="footernote">
+    <ul>
+        <li>News</li>
+        <li>Emails</li>
+        <li>Blogs</li>
+        <li>Latest</li>
+        <li>New</li>
+        <li>Versions</li>
+    </ul>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+</footer>
+    </div>
+    <div class="copy">
+        <p>copyright &copy;2025: Design by kachi light bulb  </p>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

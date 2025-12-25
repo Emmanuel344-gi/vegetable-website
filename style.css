@@ -1,0 +1,829 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Gwendolyn:wght@400;700&family=Noto+Serif+Dives+Akuru&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Passions+Conflict&family=WindSong:wght@400;500&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+html,body{
+    max-width: 100%;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+.container{
+    width: 100%;
+    padding: 0 5%;
+    background-color: gray;
+}
+
+/* styling for the header */
+.header{
+    position: absolute;
+    z-index: 999;
+backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:transparent;
+    height: 60px;
+    padding:2% 5%;
+    gap: 30px;
+    width: 90%;
+    margin-bottom: 30px;
+}
+ .change{
+    background-color: black;
+    position: fixed;
+    top: 0;
+}
+.logo h1{
+    font-size: 50px;
+    text-transform: capitalize;
+    color: white;
+    font-family: "Great Vibes", cursive;
+}
+.logo h1::first-letter{
+    color: orangered;
+}
+
+.navlist ul{
+    display: flex;
+    gap: 10px;
+     list-style: none;
+}
+.navlist ul li a{
+    text-decoration: none;
+    list-style: none;
+    font-size: 18px;
+    text-transform: capitalize;
+    color: white;
+
+}
+.search{
+    position: relative;
+    padding: 10px;
+    background-color: gray;
+    
+    background-color: white;
+}
+.result{
+    position: absolute;
+    top: 5%;
+}
+
+.searchbox{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0px;
+}
+.searchbox input{
+    height: 20px;
+    background-color: none;
+    outline: none;
+    padding: 3px;
+    border: none;
+    width: 100%;
+}
+.searchbox i{
+    color: black;
+}
+.navicon{
+    display: flex;
+    gap: 20px;
+}
+.navicon i{
+    width: 20%;
+    font-size: 23px;
+    color: orangered;
+
+}
+::placeholder{
+    width: 100%;
+}
+/* 
+home stylying */
+
+.home{
+    min-height: 100dvh;
+}
+.swiper{
+    width: 100%;
+}
+.swiper-slide{
+    width: 150%;
+    height: 100vh;
+      font-family: "Gwendolyn", cursive;
+}
+.one{
+    background-image: url("vegeta.jpg");
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+width: 100%;
+  font-family: "Gwendolyn", cursive;
+}
+.two{
+    background-image: url("basket1.jpg");
+    background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+width: 100%;
+}
+.three{
+    background-image: url("wine1.jpg");
+    background-repeat: no-repeat;
+background-position:center center;
+width: 100%;
+background-size: cover;
+}
+.menu{
+    font-size: 30px;
+    font-weight: 600;
+    display: none;
+    color: orangered;
+}
+.sidebar{ 
+    visibility: hidden;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background-color:black;
+    width: 90%;
+    flex-direction: column;
+    padding-bottom: 40px;
+    z-index: 999;
+
+}
+.sidebar li{
+    padding: 20px;
+    height: 50px;
+}
+.sidebar li a{
+    color: white;
+}
+.sidebar li:hover{
+    background-color: gray;
+    
+}
+.sidebar li:first-child {
+    margin-left: auto;
+background-color: gray;
+padding-bottom: 50px;
+    
+}
+.sidebar li:first-child a{
+    font-size: 35px;
+    padding: 20px;
+}
+.swiper-button-next{
+      color:white ;
+     background-color: transparent;
+     backdrop-filter: blur(60px);
+}
+.swiper-button-prev{
+     color:white ;
+     background-color: transparent;
+     backdrop-filter: blur(60px);
+}
+
+
+#head{
+    color: orangered;
+}
+
+.mainheader li a:hover{
+color:  orangered;
+
+}
+.swipernote{
+    margin-top: 10em;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.swipernote h3{
+    text-transform: capitalize;
+    font-size: 50px;
+    color: white;
+    font-weight: 600;
+font-family: "Open Sans", sans-serif;
+}
+.swipernote p{
+    font-size: 70px;
+    color: white;
+    font-weight: 300;
+    margin-top: 20px;
+     font-family: "Gwendolyn", cursive;
+
+}
+.swipernote button{
+    padding: 10px 30px;
+    color: white;
+    margin-top: 60px;
+    background-color: orangered;
+    border-radius: 10px;
+    text-transform: capitalize;
+    border: none;
+    font-size: 18px;
+}
+
+
+
+/* styling for product */
+.product{
+    background-color: white;
+    min-height: 100dvh;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 30px;
+}
+.product .box{
+flex-grow: 1;
+    background-color: greenyellow;
+    width: 300px ;
+    height: 230px;
+    border-radius: 10px;
+    border: 2px solid gray;
+    box-shadow: 0px 2px 2px black;
+    padding:30px 20px;
+    margin-top: 70px;
+}
+.product .box h3{
+    color: orangered;
+    text-transform: capitalize;
+    font-size: 30px;
+    font-family: "Gwendolyn", cursive;
+}
+.product .box p{
+    color: black;
+    font-size: 15px;
+    font-weight: 800;
+    margin-top: 10px 0;
+}
+.une{
+background-image: url("spice2.jpg");
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.diu{
+background-image: url("box2.jpg");
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.tree{
+background-image: url("box4.jpg");
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.box button{
+margin-top: 23px;
+padding: 5px;
+font-size: 15px;
+text-transform: capitalize;
+border: 0.5px solid black;
+background-color: white;
+color: black;
+font-weight: 600;
+}
+.box button span i{
+    font-size: 15px;
+    color: black;
+    
+}
+
+/* display product */
+.display{
+    background-color: white;
+    min-height: 100vh;
+    margin-bottom: 40px;
+}
+.displaytitle{
+    text-align: center;
+}
+.displaytitle h2{ 
+    font-size: 30px;
+     font-family: "Open Sans", sans-serif;
+}
+.displayproduct{
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    flex-wrap: wrap;
+    padding: 30px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.display .fruit, .vegetable, .spice, .drink{
+    background-color: rgba(255, 255, 255, 0.384);
+    width: 260px;
+    height: 250px;
+    margin-left: auto;
+    margin-right: auto;
+    flex-grow: 1;
+    box-shadow: 0px 1px 2px rgb(82, 80, 80);
+
+
+
+    
+}
+.displaycart  .vegetable img{
+    width: 50%;
+    height: 50%;
+    margin-left: 80px;
+     margin-top: 30px;
+}
+
+.display .vegetable span{
+    position: absolute;
+    color:rebeccapurple;
+    background-color: orangered;
+    height: 40px;
+    width: 70px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+    font-weight: 500%;
+}
+.display .vegetable p , h4{
+margin: 8px;
+color: rgb(50, 68, 50);
+font-weight: 500;
+text-transform: capitalize;
+
+}
+.display  .fruit img{
+    width: 50%;
+ height: 50%;
+        margin-left: 80px;
+        margin-top: 30px;
+
+}
+.display .fruit span{
+     position: absolute;
+    color:rebeccapurple;
+    background-color: orangered;
+    height: 40px;
+    width: 70px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+    font-weight: 500;
+
+}
+.display .fruit p{
+margin: 8px;
+color: rgb(50, 68, 50);
+font-weight: 500;
+text-transform: capitalize;
+
+}
+.display  .spice img{
+    width: 50%;
+    height: 50%;
+        margin-left: 80px;
+         margin-top: 30px;
+
+
+}
+.display .spice span{
+      position: absolute;
+    color:rebeccapurple;
+    background-color:orangered;
+    height: 40px;
+    font-weight: 500;
+    width: 70px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    text-align: center;
+    padding: 10px 0;
+    color: white;
+
+
+}
+.display .spice p{
+margin: 8px;
+color: rgb(50, 68, 50);
+font-weight: 500;
+text-transform: capitalize;
+
+}
+.displaybutton{
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+margin: 30px 0;
+}
+.displaybutton button{
+    padding: 10px 20px;
+    text-align: left;
+    text-transform: capitalize;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.555);
+}
+.displaytitle p{
+    width: 100%;
+    text-align: center;
+    margin: 20px;
+
+}
+.display .actived{
+    background-color: orangered;
+    color: white;
+    border: none;
+}
+.displayproduct .hide{
+    display: none;
+}
+
+
+/* styling for jar */
+.jar{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #dddddd;
+
+}
+.jarcontainer{
+    display: flex;
+    gap: 30px;
+
+}
+.jarcontainer img{
+    width: 50%;
+}
+.jarnote h5{
+    margin: 20px 0;
+    font-size: 36px;
+    text-transform: capitalize;
+    color:orangered;
+    font-family: "Gwendolyn", cursive;
+}
+.jarnote h2{
+    max-width: 80%;
+    font-size: 50px;
+    text-transform: capitalize;
+    margin-bottom: 80px;
+    font-family: "Open Sans", sans-serif;
+}
+.jartime{
+    display: flex;
+    gap: 80px;
+}
+.jartime p{
+    font-size: 20px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+ text-align: center;
+ margin-bottom: 10px;
+}
+.jartime h6{
+    text-align: center;
+    margin-bottom: 70px;
+}
+.jarnote button{
+    padding: 10px 20px;
+    background-color: orangered;
+    color: white;
+    text-transform: uppercase;
+    border: none;
+    font-weight: 700;
+}
+.resultprint ul{
+    position: absolute;
+    top: 100%;
+    left: 0%;
+     width: 100%;
+    border-top: 1px solid #999;
+    background-color: white;
+    padding: 15px 15px;
+}
+.resultprint ul li{
+    list-style: none;
+    border-radius: 3px;
+    padding: 15px 10px;
+    cursor: pointer;
+}
+.resultprint ul li:hover{
+    background-color: lightblue;
+}
+
+
+.timeline{
+    background-color: white;
+    min-height: 100vh;
+    padding: 15px 15px;
+}
+.linevessel{
+    max-width: 1200px;
+    width: 100%;
+    position: relative;
+    margin: 100px auto;
+}
+.linecontainer{
+    position: relative;
+    width: 40%;
+    height: 40%;
+    background-color: rgb(224, 217, 217);
+    margin: 20px auto;
+    padding: 20px;
+}
+.linecontainer h2{
+    text-transform: capitalize;
+    margin-bottom: 5px;
+    font-family: "Gwendolyn", cursive;
+    font-size: 40px;
+}
+.rightcontainer {
+    left: 270px;
+border-radius: 10px;
+}
+.leftcontainer{
+    position: relative;
+right: 270px;
+border-radius: 10px;
+}
+
+.linevessel::after{
+    position: absolute;
+    content:"";
+    width: 10px;
+    height: 100%;
+    background-color:rgb(224, 217, 217);
+    left: 50%;
+    top: 0;
+    animation: movement 7s linear forwards;
+
+}
+.leftarrow{
+    position: absolute;
+    height: 0;
+    width: 0;
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-left: 15px solid rgb(224, 217, 217);
+    left: 100%;
+    top: 5px;
+
+}
+.rightarrow{
+     position: absolute;
+    height: 0;
+    width: 0;
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-right: 15px solid rgb(224, 217, 217);
+    left:-15px ;
+    top: 5px;
+
+
+}
+.linecontainer button{
+    margin: 20px;
+    padding:3px 6px;
+    background-color: orangered;
+    text-transform: capitalize;
+    font-size: 16px;
+    border-radius: 2px;
+    border: none;
+    color: white;
+}
+@keyframes movement {
+    0%{
+        height: 0;
+    }
+    100%{
+        height: 100%;
+    }
+    
+}
+
+
+/* footer styling */
+footer{
+   height: 40vh;
+   width: 100%;
+   background-color: white;
+}
+
+.footercontainer{
+    width: 100%;
+    height: 40vh;
+    background-color: gray;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.footernote ul {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+.footernote ul li {
+    list-style: none;
+    text-decoration: none;
+}
+.footernote ul li  {
+    color: white;
+}
+
+.footericon i{
+    padding: 10px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 30px;
+}
+.copy p{
+    text-align: center;
+}
+@media(max-width:1047px){
+    .menu{
+        display: block;
+    }
+    .hidden{
+        display: none;
+    }
+    .rightcontainer {
+    left: 250px;
+border-radius: 10px;
+}
+.leftcontainer{
+    position: relative;
+right: 250px;
+border-radius: 10px;
+}
+}
+
+@media(max-width:890px){
+    .jarnote h2{
+        font-size: 30px;
+    }
+    .jartime{
+    display: flex;
+    gap: 40px;
+}
+   .rightcontainer {
+    left: 180px;
+border-radius: 10px;
+}
+.leftcontainer{
+    position: relative;
+right: 180px;
+border-radius: 10px;
+}
+}
+@media(max-width:679px){
+    .linevessel::after{
+    position: absolute;
+    content:"";
+    width: 10px;
+    height: 100%;
+    background-color:rgb(224, 217, 217);
+    left: 10%;
+}
+.linecontainer{
+    width: 80%;
+}
+.rightcontainer {
+    left:30px;
+border-radius: 10px;
+}
+.leftcontainer{
+    position: relative;
+left: 30px;
+border-radius: 10px;
+}
+.leftarrow{
+  
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-right: 15px solid rgb(224, 217, 217);
+    border-left: 0;
+    left:-15px;
+    top: 5px;
+
+}
+    .jarcontainer{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.jarcontainer img{
+    width: 100%;
+}
+.jarnote{
+    width: 100%;
+    margin-left: 50px;
+    margin-right: auto;
+}
+.displaytitle p{
+    max-width: 80%;
+    text-align: center;
+}
+}
+
+
+@media(max-width:545px){
+    .header{
+        gap: 10px;
+    }
+   .navicon,.menu{
+    position: absolute;
+    left: 30%;
+    top: 90px;
+    right: auto;
+    color: orangered;
+   }
+   .navicon{
+    margin-left: 50px;
+    color: orangered;
+   }
+   .swiper-slide{
+    width: max-content;
+   }
+   .searchbox{
+    display: flex;
+    width: 30%;
+}
+.searchbox input{
+    height: 12px;
+    background-color: none;
+    outline: none;
+    padding: 3px;
+    border: none;
+    width:100px;
+}
+.searchbox i{
+    color: black;
+}
+.jarcontainer{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+
+}
+.jarnote h2{
+    font-size: 25px;
+}
+.footernote ul {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    padding: 5px;
+}
+.footericon i{
+    padding: 10px;
+    background-color: white;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+.header{
+    gap: 10px;
+}
+}
+
+@media(max-width:445px){
+    .searchbox{
+    display: flex;
+    width: 0%;
+}
+.searchbox input{
+    height: 10px;
+    background-color: none;
+    outline: none;
+    padding: 3px;
+    border: none;
+    width:50px;
+}
+.searchbox i{
+    color: black;
+}
+.sidebar{
+    width: 100%;
+}
+}
